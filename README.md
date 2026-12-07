@@ -35,3 +35,15 @@ Currently learning programming fundamentals, Python, Linux commands, Git and Git
 - **GitHub:** https://github.com/janvii0509
 - **LinkedIn:** https://www.linkedin.com/in/janvi-bohra-a06010431/
 - **Email:** janvibohraxx@gmail.com
+- ## Capstone Project
+
+This repository demonstrates my technical learning throughout the semester.
+
+### Project Sections
+1. Linux - System Profile and Command Outputs
+2. ShellScripts - Bash Automation Scripts
+3. API - API Response JSON and Python Script
+4. Portfolio - Resume, Learning Roadmap and LinkedIn Profile
+
+### Supporting Evidence
+All project screenshots are available in the Screenshots folder.
